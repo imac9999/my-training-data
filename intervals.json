@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-12-01T11:47:42.903430",
+  "generated_at": "2026-12-02T10:06:59.407986",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i211239319",
-      "date": "2026-11-17",
-      "type": "VirtualRide",
-      "name": "Rad indoor",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 3606,
-          "avg_power": 156,
-          "max_power": 213,
-          "avg_hr": 114,
-          "max_hr": 129,
-          "avg_cadence": 83.86119,
-          "zone": 2,
-          "training_load": 36.980286,
-          "decoupling": 3.4927
-        }
-      ]
-    },
     {
       "activity_id": "i211674737",
       "date": "2026-11-18",
@@ -354,6 +333,90 @@
           "max_hr": 138,
           "avg_cadence": 79.86364,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i216962243",
+      "date": "2026-12-01",
+      "type": "Run",
+      "name": "Neuss",
+      "interval_summary": [
+        "1x 5m34s 95bpm",
+        "2x 4m47s 166bpm",
+        "4x 5m36s 162bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "334s@95bpm78rpm",
+          "duration_secs": 334,
+          "avg_hr": 95,
+          "max_hr": 159,
+          "avg_cadence": 77.61377,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "287s@166bpm83rpm",
+          "duration_secs": 285,
+          "avg_hr": 165,
+          "max_hr": 173,
+          "avg_cadence": 83.480705,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "287s@166bpm83rpm",
+          "duration_secs": 289,
+          "avg_hr": 166,
+          "max_hr": 171,
+          "avg_cadence": 82.15917,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "336s@162bpm79rpm",
+          "duration_secs": 324,
+          "avg_hr": 162,
+          "max_hr": 169,
+          "avg_cadence": 79.70679,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "336s@162bpm79rpm",
+          "duration_secs": 340,
+          "avg_hr": 160,
+          "max_hr": 165,
+          "avg_cadence": 78.91765,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "336s@162bpm79rpm",
+          "duration_secs": 337,
+          "avg_hr": 161,
+          "max_hr": 167,
+          "avg_cadence": 79.01187,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "336s@162bpm79rpm",
+          "duration_secs": 341,
+          "avg_hr": 164,
+          "max_hr": 169,
+          "avg_cadence": 79.428154,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 185,
+          "avg_hr": 167,
+          "max_hr": 171,
+          "avg_cadence": 78.35,
+          "zone": 3
         }
       ]
     }
