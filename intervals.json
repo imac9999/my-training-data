@@ -1,49 +1,10 @@
 {
-  "generated_at": "2026-12-05T22:28:09.435325",
+  "generated_at": "2026-12-06T03:24:23.069148",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i212904703",
-      "date": "2026-11-21",
-      "type": "Ride",
-      "name": "Aachen",
-      "interval_summary": [
-        "1x 22m46s 100bpm",
-        "1x 14m49s 103bpm"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 4
-        },
-        {
-          "type": "WORK",
-          "label": "1366s@100bpm",
-          "duration_secs": 1366,
-          "avg_hr": 100,
-          "max_hr": 116,
-          "zone": 1
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 152,
-          "avg_hr": 100,
-          "max_hr": 107,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "889s@103bpm",
-          "duration_secs": 889,
-          "avg_hr": 103,
-          "max_hr": 113,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i213696638",
       "date": "2026-11-23",
