@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:09:30.177223",
+  "generated_at": "2026-12-09T22:25:33.386827",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -595,6 +595,27 @@
           "max_hr": 150,
           "avg_cadence": 51.75,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i220479907",
+      "date": "2026-12-09",
+      "type": "VirtualRide",
+      "name": "Ride: Lockeres Rollen Z1/Z2 (0:50h KICKR)",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3008,
+          "avg_power": 151,
+          "max_power": 201,
+          "avg_hr": 118,
+          "max_hr": 148,
+          "avg_cadence": 89.656456,
+          "zone": 2,
+          "training_load": 28.886106,
+          "decoupling": 10.098012
         }
       ]
     }
