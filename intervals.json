@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:52:39.697054",
+  "generated_at": "2026-12-11T20:27:47.195757",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -731,6 +731,46 @@
           "avg_hr": 122,
           "max_hr": 133,
           "avg_cadence": 38.357143,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i221355173",
+      "date": "2026-12-11",
+      "type": "Run",
+      "name": "Aachen",
+      "interval_summary": [
+        "1x 36m44s 125bpm",
+        "1x 14s 128bpm",
+        "1x 6m12s 129bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "2204s@125bpm77rpm",
+          "duration_secs": 2204,
+          "avg_hr": 125,
+          "max_hr": 137,
+          "avg_cadence": 77.12205,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "14s@128bpm77rpm",
+          "duration_secs": 14,
+          "avg_hr": 128,
+          "max_hr": 130,
+          "avg_cadence": 76.71429,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "372s@129bpm77rpm",
+          "duration_secs": 372,
+          "avg_hr": 129,
+          "max_hr": 135,
+          "avg_cadence": 76.87431,
           "zone": 1
         }
       ]
