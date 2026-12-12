@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:27:47.195757",
+  "generated_at": "2026-12-12T10:41:54.265744",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -771,6 +771,22 @@
           "avg_hr": 129,
           "max_hr": 135,
           "avg_cadence": 76.87431,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i221464921",
+      "date": "2026-12-11",
+      "type": "VirtualRun",
+      "name": "Laufen outdoor",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2609,
+          "avg_hr": 126,
+          "max_hr": 137,
           "zone": 1
         }
       ]
