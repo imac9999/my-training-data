@@ -1,108 +1,10 @@
 {
-  "generated_at": "2026-12-16T19:49:56.072144",
+  "generated_at": "2026-12-17T01:16:36.915228",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i217698243",
-      "date": "2026-12-02",
-      "type": "VirtualRide",
-      "name": "FTP- / Sweet-Spot-Intervalle",
-      "interval_summary": [
-        "3x 7m58s 236w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 903,
-          "avg_power": 154,
-          "max_power": 199,
-          "avg_hr": 116,
-          "max_hr": 130,
-          "avg_cadence": 80.37835,
-          "zone": 2,
-          "training_load": 8.875113,
-          "decoupling": 4.7408586
-        },
-        {
-          "type": "WORK",
-          "label": "478s@236w88rpm",
-          "duration_secs": 480,
-          "avg_power": 236,
-          "max_power": 260,
-          "avg_hr": 140,
-          "max_hr": 150,
-          "avg_cadence": 83.5375,
-          "zone": 4,
-          "training_load": 10.892505,
-          "decoupling": 6.3217483
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 241,
-          "avg_power": 150,
-          "max_power": 231,
-          "avg_hr": 130,
-          "max_hr": 145,
-          "avg_cadence": 87.93776,
-          "zone": 2,
-          "training_load": 2.5351741,
-          "decoupling": -5.4362893
-        },
-        {
-          "type": "WORK",
-          "label": "478s@236w88rpm",
-          "duration_secs": 477,
-          "avg_power": 236,
-          "max_power": 298,
-          "avg_hr": 146,
-          "max_hr": 157,
-          "avg_cadence": 89.85535,
-          "zone": 4,
-          "training_load": 10.824427,
-          "decoupling": 6.7792397
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 247,
-          "avg_power": 150,
-          "max_power": 221,
-          "avg_hr": 135,
-          "max_hr": 158,
-          "avg_cadence": 90.16194,
-          "zone": 2,
-          "training_load": 2.5659134,
-          "decoupling": -9.451663
-        },
-        {
-          "type": "WORK",
-          "label": "478s@236w88rpm",
-          "duration_secs": 477,
-          "avg_power": 235,
-          "max_power": 266,
-          "avg_hr": 149,
-          "max_hr": 159,
-          "avg_cadence": 91.65618,
-          "zone": 4,
-          "training_load": 10.7325,
-          "decoupling": 4.666803
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1085,
-          "avg_power": 144,
-          "max_power": 237,
-          "avg_hr": 135,
-          "max_hr": 159,
-          "avg_cadence": 88.25738,
-          "zone": 2,
-          "training_load": 9.616431,
-          "decoupling": -3.1163218
-        }
-      ]
-    },
     {
       "activity_id": "i217841724",
       "date": "2026-12-03",
