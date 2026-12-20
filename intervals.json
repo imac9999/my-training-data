@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:34:51.285631",
+  "generated_at": "2026-12-20T14:52:02.382187",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -314,6 +314,51 @@
           "duration_secs": 2609,
           "avg_hr": 126,
           "max_hr": 137,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i225322276",
+      "date": "2026-12-20",
+      "type": "Ride",
+      "name": "Aachen",
+      "interval_summary": [
+        "1x 3m59s 87bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "239s@87bpm",
+          "duration_secs": 239,
+          "avg_hr": 87,
+          "max_hr": 90,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i225322278",
+      "date": "2026-12-20",
+      "type": "Ride",
+      "name": "Aachen",
+      "interval_summary": [
+        "1x 17m43s 106bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1063s@106bpm",
+          "duration_secs": 1063,
+          "avg_hr": 106,
+          "max_hr": 140,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 333,
+          "avg_hr": 98,
+          "max_hr": 115,
           "zone": 1
         }
       ]
