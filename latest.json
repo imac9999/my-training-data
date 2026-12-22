@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T18:54:21.765459",
+    "last_updated": "2026-12-22T23:39:37.659897",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -281,7 +281,7 @@
       "respiration": 14.539575,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 5928,
+      "steps": 6626,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -289,7 +289,7 @@
       "fat_g": null,
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
-      "readiness": 73.0
+      "readiness": 72.755554
     },
     "weight": {
       "weight_latest_kg": 90.2,
@@ -683,7 +683,7 @@
     "p_max": 1032,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-22T18:54:21.764489",
+    "calculation_timestamp": "2026-12-22T23:39:37.659234",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -2243,7 +2243,7 @@
       "respiration": 14.474823,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 8221,
+      "steps": 8251,
       "hydration_volume_l": null,
       "kcal_consumed": 2171,
       "carbohydrates_g": 206.11998,
@@ -2285,7 +2285,7 @@
       "respiration": 14.539575,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 5928,
+      "steps": 6626,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2293,7 +2293,7 @@
       "fat_g": null,
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
-      "readiness": 73.0
+      "readiness": 72.755554
     }
   ],
   "planned_workouts": [
