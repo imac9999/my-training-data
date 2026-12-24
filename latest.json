@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-24T09:51:22.556704",
+    "last_updated": "2026-12-24T17:01:23.339484",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -117,19 +117,19 @@
     "signals": {
       "hrv": {
         "status": "green",
-        "value": 50.7,
+        "value": 50.2,
         "baseline_7d": 50.3,
-        "delta_pct": 0.7
+        "delta_pct": -0.2
       },
       "rhr": {
         "status": "green",
         "value": 45,
-        "baseline_7d": 47.3,
-        "delta_bpm": -2.3
+        "baseline_7d": 46,
+        "delta_bpm": -1
       },
       "sleep": {
         "status": "green",
-        "hours": 7.27,
+        "hours": 7.73,
         "quality": null
       },
       "acwr": {
@@ -138,8 +138,8 @@
       },
       "ri": {
         "status": "green",
-        "value": 1.06,
-        "value_yesterday": 0.95
+        "value": 1.02,
+        "value_yesterday": 1.11
       },
       "tsb": {
         "status": "green",
@@ -260,10 +260,10 @@
         }
       },
       "resting_hr": 45,
-      "hrv": 50.65071,
+      "hrv": 50.21213,
       "sleep_quality": null,
-      "sleep_hours": 7.27,
-      "sleep_formatted": "7h16m",
+      "sleep_hours": 7.73,
+      "sleep_formatted": "7h44m",
       "sleep_score": null,
       "fatigue": null,
       "soreness": null,
@@ -278,10 +278,10 @@
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": 13.8,
+      "respiration": 14.016194,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 10192,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -289,7 +289,7 @@
       "fat_g": null,
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
-      "readiness": null
+      "readiness": 64.0
     },
     "weight": {
       "weight_latest_kg": 89.8,
@@ -319,13 +319,13 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": 1.06,
-    "recovery_index_yesterday": 0.95,
+    "recovery_index": 1.02,
+    "recovery_index_yesterday": 1.11,
     "hrv_baseline_7d": 50.3,
-    "rhr_baseline_7d": 47.3,
-    "hrv_baseline_28d": 52.0,
-    "rhr_baseline_28d": 48.0,
-    "latest_hrv": 50.65071,
+    "rhr_baseline_7d": 46,
+    "hrv_baseline_28d": 51.9,
+    "rhr_baseline_28d": 47.7,
+    "latest_hrv": 50.21213,
     "latest_rhr": 45,
     "acwr": 0.04,
     "acwr_interpretation": "undertraining",
@@ -683,7 +683,7 @@
     "p_max": 1030,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-24T09:51:22.555732",
+    "calculation_timestamp": "2026-12-24T17:01:23.338173",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -2217,11 +2217,11 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 53,
+      "resting_hr": 44,
       "hrv_rmssd": 53.3478,
       "hrv_sdnn": 48.0,
-      "sleep_hours": 6.55,
-      "sleep_formatted": "6h33m",
+      "sleep_hours": 7.98,
+      "sleep_formatted": "7h59m",
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
@@ -2240,10 +2240,10 @@
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": 14.4,
+      "respiration": 14.565029,
       "body_fat_pct": 19.4,
       "abdomen_cm": null,
-      "steps": 6622,
+      "steps": 9328,
       "hydration_volume_l": null,
       "kcal_consumed": 2176,
       "carbohydrates_g": 241.91302,
@@ -2263,10 +2263,10 @@
         }
       },
       "resting_hr": 45,
-      "hrv_rmssd": 50.65071,
+      "hrv_rmssd": 50.21213,
       "hrv_sdnn": null,
-      "sleep_hours": 7.27,
-      "sleep_formatted": "7h16m",
+      "sleep_hours": 7.73,
+      "sleep_formatted": "7h44m",
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
@@ -2285,10 +2285,10 @@
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": 13.8,
+      "respiration": 14.016194,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 10192,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2296,7 +2296,7 @@
       "fat_g": null,
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
-      "readiness": null
+      "readiness": 64.0
     }
   ],
   "planned_workouts": [
@@ -2328,7 +2328,7 @@
     "total_tss": 4,
     "activities_count": 3,
     "avg_hrv": 50.3,
-    "avg_resting_hr": 47.3
+    "avg_resting_hr": 46.0
   },
   "race_calendar": {
     "next_race": {
