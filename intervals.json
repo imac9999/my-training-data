@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:21:30.694356",
+  "generated_at": "2026-12-25T09:19:52.525708",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -103,6 +103,27 @@
           "avg_hr": 98,
           "max_hr": 115,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i227535034",
+      "date": "2026-12-24",
+      "type": "Ride",
+      "name": "Aachen / Raeren",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 5149,
+          "avg_power": 126,
+          "max_power": 823,
+          "avg_hr": 119,
+          "max_hr": 145,
+          "avg_cadence": 76.40615,
+          "zone": 1,
+          "training_load": 44.71795,
+          "decoupling": -21.947786
         }
       ]
     }
