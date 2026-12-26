@@ -1,66 +1,10 @@
 {
-  "generated_at": "2026-12-25T21:39:15.737559",
+  "generated_at": "2026-12-26T01:46:59.928550",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i221355173",
-      "date": "2026-12-11",
-      "type": "Run",
-      "name": "Aachen",
-      "interval_summary": [
-        "1x 36m44s 125bpm",
-        "1x 14s 128bpm",
-        "1x 6m12s 129bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "2204s@125bpm77rpm",
-          "duration_secs": 2204,
-          "avg_hr": 125,
-          "max_hr": 137,
-          "avg_cadence": 77.12205,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "14s@128bpm77rpm",
-          "duration_secs": 14,
-          "avg_hr": 128,
-          "max_hr": 130,
-          "avg_cadence": 76.71429,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "372s@129bpm77rpm",
-          "duration_secs": 372,
-          "avg_hr": 129,
-          "max_hr": 135,
-          "avg_cadence": 76.87431,
-          "zone": 1
-        }
-      ]
-    },
-    {
-      "activity_id": "i221464921",
-      "date": "2026-12-11",
-      "type": "VirtualRun",
-      "name": "Laufen outdoor",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2609,
-          "avg_hr": 126,
-          "max_hr": 137,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i225322276",
       "date": "2026-12-20",
